@@ -1,0 +1,342 @@
+*{
+    box-sizing:border-box;
+}
+
+
+body{
+
+    margin:0;
+    background:#f4f7fb;
+    font-family:'Segoe UI',sans-serif;
+
+}
+
+
+
+
+.student-page{
+
+    min-height:100vh;
+    padding:40px;
+
+}
+
+
+
+
+/* HEADER */
+
+
+.student-header{
+
+
+    background:linear-gradient(
+        135deg,
+        #2563eb,
+        #9333ea
+    );
+
+
+    color:white;
+
+    padding:35px;
+
+    border-radius:25px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.15);
+
+
+}
+
+
+
+.student-header h1{
+
+
+    font-size:42px;
+    font-weight:800;
+
+
+}
+
+
+
+.student-header p{
+
+    font-size:18px;
+
+}
+
+
+
+
+/* HORIZONTAL AREA */
+
+
+.content-row{
+
+
+    display:flex;
+
+    gap:30px;
+
+    margin-top:40px;
+
+
+}
+
+
+
+/* LEFT CARD */
+
+
+.add-card{
+
+
+    width:30%;
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:25px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.1);
+
+
+}
+
+
+
+
+.add-card h2{
+
+    margin-bottom:30px;
+
+    color:#2563eb;
+
+}
+
+
+
+
+
+.add-card input{
+
+
+    width:100%;
+
+    padding:15px;
+
+    margin-bottom:20px;
+
+    border-radius:15px;
+
+    border:1px solid #ddd;
+
+    outline:none;
+
+
+}
+
+
+
+.add-card input:focus{
+
+
+    border-color:#2563eb;
+
+}
+
+
+
+
+.add-card button{
+
+
+    width:100%;
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:15px;
+
+    background:linear-gradient(
+        135deg,
+        #2563eb,
+        #9333ea
+    );
+
+    color:white;
+
+    font-size:17px;
+
+    font-weight:bold;
+
+
+}
+
+
+
+
+
+
+/* TABLE */
+
+
+.table-card{
+
+
+    width:70%;
+
+    background:white;
+
+    border-radius:25px;
+
+    overflow:hidden;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.1);
+
+
+}
+
+
+
+.table-header{
+
+
+    background:#111827;
+
+    color:white;
+
+    padding:20px;
+
+
+}
+
+
+
+table{
+
+
+    width:100%;
+
+    border-collapse:collapse;
+
+
+}
+
+
+
+th{
+
+
+    background:#f1f5f9;
+
+    padding:18px;
+
+    text-align:center;
+
+
+}
+
+
+
+td{
+
+
+    padding:18px;
+
+    text-align:center;
+
+    border-bottom:1px solid #eee;
+
+
+}
+
+
+
+
+tr:hover{
+
+
+    background:#eff6ff;
+
+    transition:.3s;
+
+
+}
+
+
+
+.name{
+
+    font-weight:bold;
+
+}
+
+
+
+
+/* BUTTONS */
+
+
+.edit{
+
+
+    background:#fbbf24;
+
+    border:none;
+
+    padding:10px 14px;
+
+    border-radius:12px;
+
+    margin-right:10px;
+
+
+}
+
+
+
+.delete{
+
+
+    background:#ef4444;
+
+    color:white;
+
+    border:none;
+
+    padding:10px 14px;
+
+    border-radius:12px;
+
+
+}
+
+
+
+/* RESPONSIVE */
+
+
+@media(max-width:900px){
+
+
+    .content-row{
+
+        flex-direction:column;
+
+    }
+
+
+    .add-card,
+    .table-card{
+
+        width:100%;
+
+    }
+
+
+}
